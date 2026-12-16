@@ -1,0 +1,31 @@
+[
+  {
+    "id": "card",
+    "fields": [
+      {
+        "component": "reference",
+        "name": "img[src]",
+        "label": "Card image",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "img[alt]",
+        "label": "Image alternative text",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "p:has(> strong)",
+        "label": "Card title",
+        "valueType": "string"
+      },
+      {
+        "component": "textarea",
+        "name": ":scope > div > p:last-child",
+        "label": "Card description",
+        "valueType": "string"
+      }
+    ]
+  }
+]
