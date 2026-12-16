@@ -1,0 +1,31 @@
+[
+  {
+    "id": "hero",
+    "fields": [
+      {
+        "component": "reference",
+        "name": "img[src]",
+        "label": "Background image",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "img[alt]",
+        "label": "Image alternative text",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "h1",
+        "label": "Title",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": ":scope > div:last-child > div > p",
+        "label": "Subtitle",
+        "valueType": "string"
+      }
+    ]
+  }
+]
