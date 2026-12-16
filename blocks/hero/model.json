@@ -27,5 +27,28 @@
         "valueType": "string"
       }
     ]
+  },
+  {
+    "id": "hero.left",
+    "fields": [
+      {
+        "component": "reference",
+        "name": "img[src]",
+        "label": "Background image",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "img[alt]",
+        "label": "Image alternative text",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "h1",
+        "label": "Left-aligned title",
+        "valueType": "string"
+      }
+    ]
   }
 ]
